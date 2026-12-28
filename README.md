@@ -9,6 +9,8 @@
 
 **UrbanBlender** is a research project of UrbanSphere. We will share more here soon.
 
+<p align="center"><sub>Pictures based on open map data © OpenStreetMap contributors and public bodies, see <a href="https://github.com/UrbanSphereLab/Code2City/blob/main/docs/CREDITS.md">sources and licences</a>.</sub></p>
+
 <!-- family -->
 ---
 
